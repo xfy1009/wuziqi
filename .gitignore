@@ -1,0 +1,49 @@
+# 依赖
+node_modules/
+package-lock.json
+
+# 构建输出
+dist/
+build/
+*.local
+
+# 编辑器和IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# 日志文件
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# 环境变量
+.env
+.env.local
+.env.*.local
+
+# 临时文件
+*.tmp
+*.temp
+tmpclaude-*
+
+# Claude本地配置
+.claude/settings.local.json
+
+# 系统文件
+Thumbs.db
+.DS_Store
+
+# 测试覆盖率
+coverage/
+*.lcov
+.nyc_output/
+
+# 调试
+.vscode-test/
